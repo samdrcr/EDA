@@ -1,0 +1,400 @@
+{
+  "shape": {
+    "rows": 1017,
+    "columns": [
+      "video_id",
+      "title",
+      "publish_date",
+      "duration_sec",
+      "views",
+      "likes",
+      "comments",
+      "views_per_day",
+      "engagement_rate",
+      "is_views_outlier_iqr",
+      "url",
+      "year",
+      "is_ai"
+    ]
+  },
+  "date_range": {
+    "min": "2017-05-27",
+    "max": "2026-12-15",
+    "missing": 1
+  },
+  "missing": {
+    "video_id": 0,
+    "title": 0,
+    "publish_date": 1,
+    "duration_sec": 0,
+    "views": 0,
+    "likes": 17,
+    "comments": 29,
+    "views_per_day": 1,
+    "engagement_rate": 42,
+    "is_views_outlier_iqr": 0,
+    "url": 0,
+    "year": 1,
+    "is_ai": 0
+  },
+  "duplicates": {
+    "full_rows": 0,
+    "video_id": 0,
+    "title": 0,
+    "url": 0
+  },
+  "views": {
+    "total": 42772247,
+    "median": 25484.0,
+    "mean": 42057.273352999015,
+    "p25": 11012.0,
+    "p75": 46076.0,
+    "p90": 85162.2,
+    "max": 852927,
+    "top10_share": 0.13720057774846386,
+    "top100_share": 0.437620310197872,
+    "iqr_outliers": 76
+  },
+  "top_videos": [
+    {
+      "video_id": "R3x9dRZPlhw",
+      "title": "超香沙漠金 iPhone 16 Pro Max 快速開箱，feat. imos SOLID-EX2 低藍光藍寶石玻璃保護貼",
+      "publish_date": "2024-09-20",
+      "views": 852927,
+      "likes": 1345.0,
+      "comments": 18.0,
+      "url": "https://www.youtube.com/watch?v=R3x9dRZPlhw"
+    },
+    {
+      "video_id": "Ti1OLIBfx2I",
+      "title": "偷窺利器？網路販售黑科技「透視望遠鏡」實測！（同場加映炸彈開花音樂蠟燭）",
+      "publish_date": "2022-03-14",
+      "views": 793009,
+      "likes": 5834.0,
+      "comments": 146.0,
+      "url": "https://www.youtube.com/watch?v=Ti1OLIBfx2I"
+    },
+    {
+      "video_id": "ppHdZfcDZug",
+      "title": "KURO 酷樂 K 歌 AI 音響：數萬首美華合法曲庫+無限YouTube歌曲、雙人K歌、評分系統訓練你成為歌神",
+      "publish_date": "2021-12-03",
+      "views": 723963,
+      "likes": 432.0,
+      "comments": 1.0,
+      "url": "https://www.youtube.com/watch?v=ppHdZfcDZug"
+    },
+    {
+      "video_id": "Nc3bTBA4meo",
+      "title": "老電腦別丟掉！安裝 Google 免費作業系統安裝教學（Chrome OS Flex /CloudReady）",
+      "publish_date": "2022-03-10",
+      "views": 670577,
+      "likes": 9967.0,
+      "comments": 663.0,
+      "url": "https://www.youtube.com/watch?v=Nc3bTBA4meo"
+    },
+    {
+      "video_id": "hsFeWiPEwbI",
+      "title": "「非情色」真人尺寸蒂法公仔開箱動手玩 feat H-BOX",
+      "publish_date": "2023-01-18",
+      "views": 603479,
+      "likes": 2943.0,
+      "comments": 230.0,
+      "url": "https://www.youtube.com/watch?v=hsFeWiPEwbI"
+    },
+    {
+      "video_id": "SPZAP0fFTOs",
+      "title": "「教學」讓 Windows 也能跟 iPhone 無線互相傳檔，跟 AirDrop 一樣方便！（電腦請設固定IP）",
+      "publish_date": "2021-03-12",
+      "views": 564989,
+      "likes": 10867.0,
+      "comments": 1400.0,
+      "url": "https://www.youtube.com/watch?v=SPZAP0fFTOs"
+    },
+    {
+      "video_id": "vDTzDXbzXJk",
+      "title": "《機動警察》迷看了會瘋！ 真的可以操控的 PATLABOR LAB 1：1 英格蘭姆駕駛體驗",
+      "publish_date": "2026-11-01",
+      "views": 427148,
+      "likes": 2150.0,
+      "comments": 211.0,
+      "url": "https://www.youtube.com/watch?v=vDTzDXbzXJk"
+    },
+    {
+      "video_id": "eOgB98TQJWY",
+      "title": "傻子才去百貨公司買玩具？只要半價的大型玩具批發賣場動眼看（ft. 聯萌玩具）",
+      "publish_date": "2022-02-26",
+      "views": 422562,
+      "likes": 5006.0,
+      "comments": 810.0,
+      "url": "https://www.youtube.com/watch?v=eOgB98TQJWY"
+    },
+    {
+      "video_id": "ykkbVBns6mU",
+      "title": "沒有 Apple TV 也可以 Airplay！Airplay Receiver for windows",
+      "publish_date": "2020-03-23",
+      "views": 418746,
+      "likes": 1629.0,
+      "comments": 127.0,
+      "url": "https://www.youtube.com/watch?v=ykkbVBns6mU"
+    },
+    {
+      "video_id": "ROTYb1ZVqHA",
+      "title": "「踩雷開箱」網路上一千多的4K畫質空拍機真的能買嗎？實測給你看",
+      "publish_date": "2020-09-11",
+      "views": 390977,
+      "likes": 4578.0,
+      "comments": 340.0,
+      "url": "https://www.youtube.com/watch?v=ROTYb1ZVqHA"
+    }
+  ],
+  "by_year": [
+    {
+      "year": 2017.0,
+      "n": 26,
+      "views_median": 19519.5,
+      "views_per_day_median": 5.699999999999999,
+      "engagement_median": 0.0023,
+      "ai_share": 0.0
+    },
+    {
+      "year": 2018.0,
+      "n": 66,
+      "views_median": 16680.5,
+      "views_per_day_median": 5.4,
+      "engagement_median": 0.00375,
+      "ai_share": 0.045454545454545456
+    },
+    {
+      "year": 2019.0,
+      "n": 78,
+      "views_median": 12692.5,
+      "views_per_day_median": 4.800000000000001,
+      "engagement_median": 0.00635,
+      "ai_share": 0.038461538461538464
+    },
+    {
+      "year": 2020.0,
+      "n": 182,
+      "views_median": 19344.5,
+      "views_per_day_median": 8.15,
+      "engagement_median": 0.00935,
+      "ai_share": 0.038461538461538464
+    },
+    {
+      "year": 2021.0,
+      "n": 151,
+      "views_median": 28893.0,
+      "views_per_day_median": 14.5,
+      "engagement_median": 0.00835,
+      "ai_share": 0.026490066225165563
+    },
+    {
+      "year": 2022.0,
+      "n": 134,
+      "views_median": 28054.5,
+      "views_per_day_median": 17.25,
+      "engagement_median": 0.010700000000000001,
+      "ai_share": 0.04477611940298507
+    },
+    {
+      "year": 2023.0,
+      "n": 99,
+      "views_median": 23805.0,
+      "views_per_day_median": 19.4,
+      "engagement_median": 0.0112,
+      "ai_share": 0.18181818181818182
+    },
+    {
+      "year": 2024.0,
+      "n": 86,
+      "views_median": 24199.5,
+      "views_per_day_median": 28.05,
+      "engagement_median": 0.012,
+      "ai_share": 0.13953488372093023
+    },
+    {
+      "year": 2025.0,
+      "n": 82,
+      "views_median": 30131.5,
+      "views_per_day_median": 54.95,
+      "engagement_median": 0.0123,
+      "ai_share": 0.35365853658536583
+    },
+    {
+      "year": 2026.0,
+      "n": 112,
+      "views_median": 34774.5,
+      "views_per_day_median": 237.45,
+      "engagement_median": 0.007549999999999999,
+      "ai_share": 0.42857142857142855
+    }
+  ],
+  "topics": {
+    "開箱 unboxing": {
+      "n": 391,
+      "views_median": 28253.0,
+      "engagement_median": 0.00775
+    },
+    "評測/實測 review/test": {
+      "n": 223,
+      "views_median": 27604.0,
+      "engagement_median": 0.0071
+    },
+    "手機 phones": {
+      "n": 172,
+      "views_median": 28082.5,
+      "engagement_median": 0.0092
+    },
+    "教學/方法 tutorial/how-to": {
+      "n": 137,
+      "views_median": 29451.0,
+      "engagement_median": 0.0142
+    },
+    "iPhone/Apple": {
+      "n": 111,
+      "views_median": 28335.0,
+      "engagement_median": 0.009049999999999999
+    },
+    "Windows/電腦 Windows/PC": {
+      "n": 102,
+      "views_median": 37267.0,
+      "engagement_median": 0.0099
+    },
+    "便宜/免費/省錢 cheap/free": {
+      "n": 51,
+      "views_median": 35968.0,
+      "engagement_median": 0.0122
+    },
+    "遊戲 gaming": {
+      "n": 42,
+      "views_median": 33049.0,
+      "engagement_median": 0.0095
+    },
+    "相機/攝影/空拍 camera/drone": {
+      "n": 76,
+      "views_median": 20942.5,
+      "engagement_median": 0.0096
+    },
+    "玩具/公仔/模型 toys/figures": {
+      "n": 30,
+      "views_median": 9490.5,
+      "engagement_median": 0.0138
+    }
+  },
+  "correlations_spearman": {
+    "duration_sec": {
+      "duration_sec": 1.0,
+      "views": 0.267,
+      "likes": 0.398,
+      "comments": 0.297,
+      "views_per_day": 0.431,
+      "engagement_rate": 0.221
+    },
+    "views": {
+      "duration_sec": 0.267,
+      "views": 1.0,
+      "likes": 0.708,
+      "comments": 0.602,
+      "views_per_day": 0.819,
+      "engagement_rate": -0.264
+    },
+    "likes": {
+      "duration_sec": 0.398,
+      "views": 0.708,
+      "likes": 1.0,
+      "comments": 0.84,
+      "views_per_day": 0.642,
+      "engagement_rate": 0.425
+    },
+    "comments": {
+      "duration_sec": 0.297,
+      "views": 0.602,
+      "likes": 0.84,
+      "comments": 1.0,
+      "views_per_day": 0.498,
+      "engagement_rate": 0.409
+    },
+    "views_per_day": {
+      "duration_sec": 0.431,
+      "views": 0.819,
+      "likes": 0.642,
+      "comments": 0.498,
+      "views_per_day": 1.0,
+      "engagement_rate": -0.142
+    },
+    "engagement_rate": {
+      "duration_sec": 0.221,
+      "views": -0.264,
+      "likes": 0.425,
+      "comments": 0.409,
+      "views_per_day": -0.142,
+      "engagement_rate": 1.0
+    }
+  },
+  "ai_vs_non_ai": {
+    "all": {
+      "ai": {
+        "n": 130,
+        "views_median": 31015.5,
+        "views_per_day_median": 51.0,
+        "engagement_median": 0.0097,
+        "duration_median_sec": 826.5
+      },
+      "non_ai": {
+        "n": 887,
+        "views_median": 24277.0,
+        "views_per_day_median": 14.7,
+        "engagement_median": 0.0085,
+        "duration_median_sec": 487.0
+      }
+    },
+    "2023_onward": {
+      "ai": {
+        "n": 107,
+        "views_median": 31224.0,
+        "views_per_day_median": 66.7,
+        "engagement_median": 0.0108,
+        "duration_median_sec": 899.0
+      },
+      "non_ai": {
+        "n": 272,
+        "views_median": 28230.5,
+        "views_per_day_median": 38.2,
+        "engagement_median": 0.0103,
+        "duration_median_sec": 595.5
+      }
+    },
+    "2025_onward": {
+      "ai": {
+        "n": 77,
+        "views_median": 33175.0,
+        "views_per_day_median": 142.3,
+        "engagement_median": 0.01005,
+        "duration_median_sec": 1016.0
+      },
+      "non_ai": {
+        "n": 117,
+        "views_median": 32578.0,
+        "views_per_day_median": 132.5,
+        "engagement_median": 0.0081,
+        "duration_median_sec": 608.0
+      }
+    }
+  },
+  "title_signals_2025_onward": {
+    "實測 hands-on test": {
+      "n": 35,
+      "views_median_with": 41305.0,
+      "views_median_without": 31476.0,
+      "engagement_median_with": 0.00675,
+      "engagement_median_without": 0.0108
+    },
+    "教學/方法 tutorial/how-to": {
+      "n": 27,
+      "views_median_with": 39017.0,
+      "views_median_without": 32146.0,
+      "engagement_median_with": 0.0204,
+      "engagement_median_without": 0.00785
+    }
+  }
+}
